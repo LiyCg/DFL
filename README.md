@@ -6,13 +6,16 @@ Overview of the proposed method at inference time (a) and the illustration of au
 ![Teaser Image](readme_images/method.png)
 
 
-## :gear: Install Environment via Anaconda (Recommended)
-    conda env create -f environment.yml
-    conda activate dfl
+## Environment
+
+This checkout does not include a Conda environment file. Check the imports in the two test scripts below when preparing your environment.
 
 DFL requires ReenactNet and BPNet checkpoints for execution
 
 ## Testing
+
+- [ReenactNet test script](src/reenactNet/test.py)
+- [BPNet test script](src/bpNet/test.py)
 
 
 ## :mailbox_with_mail: Contact
