@@ -165,6 +165,8 @@ class FaceImgDataset(Dataset):
                             img = TF.rotate(img, angle=20.0)
                             img = img.permute(1, 2, 0).numpy() * 255.0
                 
+                warped_img = img.copy() / 255.0
+
                 if self.aug_random:
                     warped_img = self.transform['random'](img.astype("uint8"))
                     warped_img = warped_img.permute(1, 2, 0).numpy() 
