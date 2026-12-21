@@ -3,7 +3,7 @@
 ![Teaser Image](readme_images/teaser.png)
 ## Overview
 Overview of the proposed method at inference time (a) and the illustration of automatic patch extraction (b) using local patch extraction around the lips as an example.
-![Teaser Image](readme_images/method.png)
+![Panel (a) shows the inference pipeline. Panel (b) illustrates automatic patch extraction around the lips.](readme_images/method.png)
 
 
 ## :gear: Install Environment via Anaconda (Recommended)
