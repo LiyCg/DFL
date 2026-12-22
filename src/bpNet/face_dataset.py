@@ -196,7 +196,9 @@ class FaceImgDataset_local_test(Dataset):
         self.img_eyel_file_list = loaded_data[load_list[1]]
         self.img_eyer_file_list = loaded_data[load_list[2]]
         self.img_lips_file_list = loaded_data[load_list[3]]
-        assert len(self.img_eyel_file_list) == len(self.img_eyer_file_list) == len(self.img_lips_file_list)
+        counts = {name: len(loaded_data[name]) for name in load_list}
+        if len(set(counts.values())) != 1:
+            raise ValueError(f"Mismatched BPNet test image counts: {counts}")
         self.index = len(self.img_eyel_file_list)
 
         self.transform = {
